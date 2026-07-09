@@ -93,7 +93,7 @@ export default function ReservationForm() {
               <div className="flex items-center space-x-3">
                 <div className="w-10 h-10 rounded-full overflow-hidden bg-cream-dark border-2 border-rose/20">
                   <img 
-                    src="/assets/images/reservation-host.webp" 
+                    src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=600&h=450&fit=crop&q=80" /* DEMO STOCK IMAGE */ 
                     alt="Attentive Cafe Hostess" 
                     className="w-full h-full object-cover"
                     referrerPolicy="no-referrer"

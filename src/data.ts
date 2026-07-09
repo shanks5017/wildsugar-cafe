@@ -12,6 +12,7 @@ export const BRAND_FACTS = {
   services: ["Dine-in", "Takeaway", "No-contact delivery"]
 };
 
+// DEMO NOTE: SAMPLE CONTENT — replace prices and details before public launch
 export const MENU_ITEMS: MenuItem[] = [
   // Pastries & Cakes
   {
@@ -21,7 +22,7 @@ export const MENU_ITEMS: MenuItem[] = [
     description: "An elegant, velvet trilogy of dark, milk, and white chocolate mousse layers.",
     price: null,
     tags: ["Signature", "Best Seller"],
-    image: "/assets/images/menu-mousse-triple.webp"
+    image: "https://images.pexels.com/photos/10538142/pexels-photo-10538142.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" // DEMO STOCK IMAGE — swap for real owner photography before launch
   },
   {
     id: "mousse-opium",
@@ -30,7 +31,7 @@ export const MENU_ITEMS: MenuItem[] = [
     description: "Decadently silky dark chocolate mousse finished with a mirror-glaze drape.",
     price: null,
     tags: ["Chef's Special"],
-    image: "/assets/images/menu-mousse-opium.webp"
+    image: "https://images.pexels.com/photos/12118046/pexels-photo-12118046.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" // DEMO STOCK IMAGE — swap for real owner photography before launch
   },
   {
     id: "cake-ferrero",
@@ -38,7 +39,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "pastries",
     description: "Roasted hazelnut sponge layered with whipped praline cream and toasted gold foil.",
     price: null,
-    image: "/assets/images/menu-cake-ferrero.webp"
+    image: "https://images.pexels.com/photos/34073604/pexels-photo-34073604.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" // DEMO STOCK IMAGE — swap for real owner photography before launch
   },
   {
     id: "cake-blueberry",
@@ -46,7 +47,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "pastries",
     description: "Intense cocoa crumb layered with a tart, wild mountain blueberry reduction.",
     price: null,
-    image: "/assets/images/menu-cake-blueberry.webp"
+    image: "https://images.pexels.com/photos/26053436/pexels-photo-26053436.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" // DEMO STOCK IMAGE — swap for real owner photography before launch
   },
   {
     id: "cake-sinful",
@@ -55,7 +56,7 @@ export const MENU_ITEMS: MenuItem[] = [
     description: "The ultimate chocolate luxury: deep fudge cake layered with molten, warm ganache.",
     price: null,
     tags: ["Indulgent"],
-    image: "/assets/images/menu-cake-sinful.webp"
+    image: "https://images.pexels.com/photos/33312980/pexels-photo-33312980.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" // DEMO STOCK IMAGE — swap for real owner photography before launch
   },
   {
     id: "cheesecake-artisan",
@@ -63,7 +64,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "pastries",
     description: "Slow-baked, rich cream cheese resting on a perfectly caramelized graham cracker base.",
     price: null,
-    image: "/assets/images/menu-cheesecake-artisan.webp"
+    image: "https://images.pexels.com/photos/31799935/pexels-photo-31799935.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" // DEMO STOCK IMAGE — swap for real owner photography before launch
   },
   {
     id: "waffles-signature",
@@ -71,7 +72,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "pastries",
     description: "Crispy, golden-pearl sugar waffles, brushed with butter and lightly dusted with snow sugar.",
     price: null,
-    image: "/assets/images/menu-waffles-signature.webp"
+    image: "https://images.pexels.com/photos/5848187/pexels-photo-5848187.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" // DEMO STOCK IMAGE — swap for real owner photography before launch
   },
   {
     id: "chocolate-burger",
@@ -80,7 +81,7 @@ export const MENU_ITEMS: MenuItem[] = [
     description: "A playful, toasted brioche bun cradling a dense, frozen dark chocolate ganache patty.",
     price: null,
     tags: ["Unconventional"],
-    image: "/assets/images/menu-chocolate-burger.webp"
+    image: "https://images.pexels.com/photos/28498172/pexels-photo-28498172.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" // DEMO STOCK IMAGE
   },
 
   // Savory
@@ -90,7 +91,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "savory",
     description: "Attentive clay-oven spiced chicken, charred gently and served with cooling mint emulsion.",
     price: null,
-    image: "/assets/images/menu-tandoori-chicken.webp"
+    image: "https://images.pexels.com/photos/30682903/pexels-photo-30682903.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" // DEMO STOCK IMAGE
   },
   {
     id: "cheese-balls",
@@ -98,7 +99,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "savory",
     description: "Crisp panko shells holding a warm, rich core of herb-flecked artisanal cheeses.",
     price: null,
-    image: "/assets/images/menu-cheese-balls.webp"
+    image: "https://images.pexels.com/photos/34692572/pexels-photo-34692572.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" // DEMO STOCK IMAGE
   },
   {
     id: "pasta-signature",
@@ -106,7 +107,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "savory",
     description: "Freshly hand-tossed pasta coated in a luxurious, creamy velouté with flame-roasted vegetables.",
     price: null,
-    image: "/assets/images/menu-pasta-signature.webp"
+    image: "https://images.pexels.com/photos/1438672/pexels-photo-1438672.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" // DEMO STOCK IMAGE
   },
   {
     id: "burger-classic-veg",
@@ -114,7 +115,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "savory",
     description: "Spiced garden patty, melting Swiss cheese, and hand-cut crisp heirloom tomatoes.",
     price: null,
-    image: "/assets/images/menu-burger-classic-veg.webp"
+    image: "https://images.pexels.com/photos/7837694/pexels-photo-7837694.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" // DEMO STOCK IMAGE
   },
   {
     id: "burger-mexican",
@@ -122,7 +123,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "savory",
     description: "Fiery jalapeño crust, smoky charred salsa, and a velvety layer of fresh avocado.",
     price: null,
-    image: "/assets/images/menu-burger-mexican.webp"
+    image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&h=450&fit=crop&q=80" // DEMO STOCK IMAGE
   },
   {
     id: "burger-paneer-makhani",
@@ -130,7 +131,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "savory",
     description: "Slab of grilled paneer drenched in our signature butter-masala glaze on brioche.",
     price: null,
-    image: "/assets/images/menu-burger-paneer-makhani.webp"
+    image: "https://images.pexels.com/photos/31109615/pexels-photo-31109615.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" // DEMO STOCK IMAGE
   },
   {
     id: "burger-fish",
@@ -138,7 +139,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "savory",
     description: "Crisp cod fillet draped in a tangy, lemon-caper tartar served on toasted bun.",
     price: null,
-    image: "/assets/images/menu-burger-fish.webp"
+    image: "https://images.pexels.com/photos/7497224/pexels-photo-7497224.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" // DEMO STOCK IMAGE
   },
   {
     id: "burger-jucy-lucy",
@@ -147,7 +148,7 @@ export const MENU_ITEMS: MenuItem[] = [
     description: "Twin grilled patties stuffed with a secret, molten core of cheddar cheese.",
     price: null,
     tags: ["Decadent"],
-    image: "/assets/images/menu-burger-jucy-lucy.webp"
+    image: "https://images.pexels.com/photos/6697455/pexels-photo-6697455.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" // DEMO STOCK IMAGE
   },
 
   // Beverages
@@ -157,7 +158,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "beverages",
     description: "Vibrant Italian citrus essence steeped with hand-plucked green tea leaves.",
     price: null,
-    image: "/assets/images/menu-tea-amalfi.webp"
+    image: "https://images.pexels.com/photos/21853093/pexels-photo-21853093.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" // DEMO STOCK IMAGE
   },
   {
     id: "tea-moroccan",
@@ -165,7 +166,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "beverages",
     description: "Crisp spearmint leaves infused gently in gunpowder green tea with raw honey.",
     price: null,
-    image: "/assets/images/menu-tea-moroccan.webp"
+    image: "https://images.pexels.com/photos/12898335/pexels-photo-12898335.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" // DEMO STOCK IMAGE
   },
   {
     id: "tea-chamomile",
@@ -173,7 +174,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "beverages",
     description: "Delicate Egyptian chamomile blossoms rounded with a crisp lemongrass touch.",
     price: null,
-    image: "/assets/images/menu-tea-chamomile.webp"
+    image: "https://images.pexels.com/photos/8257749/pexels-photo-8257749.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" // DEMO STOCK IMAGE
   },
   {
     id: "tea-green",
@@ -181,7 +182,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "beverages",
     description: "Muted, vegetal premium green tea leaves for a restorative, clean finish.",
     price: null,
-    image: "/assets/images/menu-tea-green.webp"
+    image: "https://images.pexels.com/photos/8004603/pexels-photo-8004603.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" // DEMO STOCK IMAGE
   },
   {
     id: "tea-breakfast",
@@ -189,7 +190,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "beverages",
     description: "Robust, full-bodied black tea leaves, curated for pairing with warm cream.",
     price: null,
-    image: "/assets/images/menu-tea-breakfast.webp"
+    image: "https://images.pexels.com/photos/33467199/pexels-photo-33467199.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" // DEMO STOCK IMAGE
   },
   {
     id: "coffee-specialty",
@@ -198,10 +199,11 @@ export const MENU_ITEMS: MenuItem[] = [
     description: "Slow-roasted espresso pulled meticulously and served in handmade ceramic cups.",
     price: null,
     tags: ["Artisan"],
-    image: "/assets/images/menu-coffee-specialty.webp"
+    image: "https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=600&h=450&fit=crop&q=80" // DEMO STOCK IMAGE
   }
 ];
 
+// DEMO NOTE: SAMPLE CONTENT — replace before public launch
 export const TESTIMONIALS: Testimonial[] = [
   {
     id: "review-1",

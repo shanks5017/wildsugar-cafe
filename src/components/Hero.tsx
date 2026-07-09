@@ -110,7 +110,7 @@ export default function Hero({ onReserveClick, onMenuClick }: HeroProps) {
             className="relative w-full max-w-[450px] aspect-[4/5] bg-cream-dark shadow-xl overflow-hidden border-8 border-paper"
           >
             <SlowRevealImage 
-              src="/assets/images/hero-signature-cake.webp" 
+              src="https://images.pexels.com/photos/17365318/pexels-photo-17365318.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" /* DEMO STOCK IMAGE — swap for real owner photography before launch */ 
               alt="Premium Pastry Art at Wild Sugar Patisserie"
               className="w-full h-full"
               imgClassName="hover:scale-105 transition-transform duration-1000"
@@ -138,7 +138,7 @@ export default function Hero({ onReserveClick, onMenuClick }: HeroProps) {
             className="absolute -bottom-10 -left-6 lg:-left-12 w-[180px] sm:w-[220px] aspect-[1/1] bg-paper shadow-2xl overflow-hidden border-4 border-paper hidden sm:block z-20"
           >
             <SlowRevealImage 
-              src="/assets/images/hero-ceramic-coffee.webp" 
+              src="https://images.pexels.com/photos/5864226/pexels-photo-5864226.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" /* DEMO STOCK IMAGE */ 
               alt="Signature artisan coffee cup"
               className="w-full h-full"
               imgClassName="hover:rotate-1 transition-transform duration-700"

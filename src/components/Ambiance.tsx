@@ -37,7 +37,7 @@ export default function Ambiance() {
           >
             <div className="aspect-[4/5] bg-cream-dark overflow-hidden border border-rose/10 shadow-sm relative">
               <SlowRevealImage 
-                src="/assets/images/ambiance-interior.webp" 
+                src="https://images.pexels.com/photos/18832554/pexels-photo-18832554.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" /* DEMO STOCK IMAGE */ 
                 alt="Cozy Parisian Cafe Ambiance"
                 className="w-full h-full"
                 imgClassName="hover:scale-105 transition-transform duration-700"
@@ -68,7 +68,7 @@ export default function Ambiance() {
           >
             <div className="aspect-[4/5] bg-cream-dark overflow-hidden border border-rose/10 shadow-sm relative">
               <SlowRevealImage 
-                src="/assets/images/ambiance-ceramic-tea.webp" 
+                src="https://images.pexels.com/photos/416583/pexels-photo-416583.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" /* DEMO STOCK IMAGE */ 
                 alt="Specialty Tea in Ceramic Pots"
                 className="w-full h-full"
                 imgClassName="hover:scale-105 transition-transform duration-700"
@@ -99,7 +99,7 @@ export default function Ambiance() {
           >
             <div className="aspect-[4/5] bg-cream-dark overflow-hidden border border-rose/10 shadow-sm relative">
               <SlowRevealImage 
-                src="/assets/images/ambiance-staff-hospitality.webp" 
+                src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=600&h=450&fit=crop&q=80" /* DEMO STOCK IMAGE */ 
                 alt="Attentive Service at Wild Sugar"
                 className="w-full h-full"
                 imgClassName="hover:scale-105 transition-transform duration-700"
